@@ -1,0 +1,11 @@
+donor_id,name,email,last_donation_date,total_donations,donation_frequency,donor_type
+001,Sarah Mitchell,sarah.m@email.com,2025-11-15,1250,monthly,individual
+002,James & Carol Nguyen,jcnguyen@email.com,2024-06-03,500,annual,individual
+003,I-MED Radiology,giving@imed.com.au,2025-09-01,10000,annual,corporate
+004,Priya Sharma,priya.sharma@email.com,2023-12-20,150,one-off,individual
+005,Tom Reeves,tom.reeves@email.com,2025-03-10,800,annual,individual
+006,Brisbane Community Trust,bct@brisbanect.org,2024-01-15,5000,annual,corporate
+007,Amanda Kowalski,a.kowalski@email.com,2026-02-28,2100,monthly,individual
+008,David & Sue Park,dspark@email.com,2024-08-22,300,one-off,individual
+009,Megan Flores,megan.f@email.com,2023-09-05,75,one-off,individual
+010,Northside Rotary Club,admin@northsiderotary.org,2025-05-20,2500,annual,corporate
